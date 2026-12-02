@@ -1,0 +1,36 @@
+Employee_ID,Employee_Name,Age,Department,Job_Title,Joining_Date,Salary_INR,Performance_Rating,Employment_Status,Location
+E001,Aarav Sharma,28.0,IT,Data Analyst,2022-04-15,65000,4,Active,Pune
+E002,Sara Khan,31.0,HR,HR Executive,2021-06-15,58000,5,Active,Pune
+E003,Rohan Patil,30.0,Finance,Accountant,2020-09-10,52000,3,Active,Mumbai
+E004,Meera Joshi,26.0,IT,Software Developer,2023-01-08,72000,4,Active,Pune
+E005,Kabir Shaikh,35.0,Sales,Sales Associate,2019-11-20,61000,2,Active,Nashik
+E006,Ananya Desai,29.0,Marketing,Marketing Analyst,2021-03-12,56000,4,Active,Mumbai
+E007,Ishaan Kulkarni,42.0,Finance,Finance Manager,2016-07-01,105000,5,Active,Pune
+E008,Fatima Ali,24.0,HR,Recruiter,2024-02-19,42000,4,Active,Pune
+E009,Dev Mehta,33.0,IT,QA Engineer,2018-05-30,78000,3,Active,Mumbai
+E010,Priya Nair,27.0,Marketing,Content Specialist,2022-08-14,56000,4,Active,Pune
+E011,Aditya More,30.0,Sales,Sales Executive,2020-12-05,61000,3,Active,Nagpur
+E012,Nisha Verma,38.0,Finance,Senior Accountant,2017-10-22,89000,4,Active,Mumbai
+E013,Omkar Jadhav,22.0,IT,Junior Developer,2024-06-03,39000,3,Active,Pune
+E014,Zoya Mirza,34.0,HR,HR Manager,2018-04-17,92000,5,Active,Mumbai
+E015,Rahul Singh,29.0,Operations,Operations Executive,2021-09-09,54000,3,Active,Pune
+E016,Ira Chavan,25.0,Marketing,SEO Analyst,2023-05-11,48000,4,Active,Nashik
+E017,Samar Khan,41.0,IT,IT Manager,2015-02-28,125000,5,Active,Pune
+E018,Tara Gupta,32.0,Finance,Financial Analyst,2019-07-16,75000,3,On Leave,Mumbai
+E019,Arjun Pawar,27.0,Sales,Sales Associate,2022-11-01,51000,2,Active,Pune
+E020,Maya Iyer,36.0,Operations,Operations Manager,2017-03-21,98000,4,Active,Mumbai
+E021,Neil D'Souza,29.0,IT,Data Analyst,2021-01-25,69000,4,Active,Pune
+E022,Sana Qureshi,30.0,HR,HR Assistant,2023-07-07,40000,3,Active,Pune
+E023,Vikram Rao,45.0,Finance,Finance Manager,2014-08-18,118000,5,Active,Mumbai
+E024,Riya Bansal,28.0,Marketing,Marketing Executive,2022-02-02,57000,3,Active,Pune
+E025,Kunal Shah,31.0,Sales,Sales Manager,2018-12-12,88000,4,Active,Nagpur
+E026,Pooja Kulkarni,27.0,Operations,Operations Associate,2023-09-18,46000,3,Active,Pune
+E027,Yash Thakur,39.0,IT,Systems Analyst,2016-06-06,83000,4,Active,Mumbai
+E028,Aisha Khan,23.0,Marketing,Social Media Executive,2024-01-10,38000,3,Active,Pune
+E029,Manav Shah,34.0,Finance,Accountant,2019-04-24,64000,4,Active,Mumbai
+E030,Diya Rao,29.0,Sales,Sales Executive,2021-10-13,59000,3,Active,Pune
+E031,Ritesh Pawar,30.0,HR,HR Coordinator,2022-05-06,47000,3,Active,Pune
+E032,Simran Kaur,30.0,Marketing,Brand Executive,2022-05-06,62000,3,Active,Mumbai
+E033,Farhan Ahmed,29.0,IT,Support Engineer,2020-10-01,55000,3,Active,Pune
+E010,Priya Nair,27.0,Marketing,Content Specialist,2022-08-14,56000,4,Active,Pune
+E034,Ritesh Example,,it,HR Coordinator,2022-05-06,-47000,6,Active,Pune
